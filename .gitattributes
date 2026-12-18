@@ -1,0 +1,9 @@
+# Windows-скрипты должны скачиваться с CRLF; остальные текстовые файлы — с LF.
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.js text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.sha256 text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
