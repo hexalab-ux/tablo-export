@@ -4,9 +4,9 @@
 
 Он читает локальные данные Яндекс Браузера, собирает плитки со всех синхронизированных устройств и сохраняет JSON-файлы, которые импортируются в ViBoo.
 
-**Версия набора:** 1.1
+**Версия набора:** 1.2
 
-**Скачать для Windows:** [Releases → ViBoo-Yandex-Tablo-Export-1.1.zip](https://github.com/hexalab-ux/tablo-export/releases/latest)  
+**Скачать для Windows:** [Releases → ViBoo-Yandex-Tablo-Export-1.2.zip](https://github.com/hexalab-ux/tablo-export/releases/latest)  
 **Исходники:** [github.com/hexalab-ux/tablo-export](https://github.com/hexalab-ux/tablo-export)
 
 ---
@@ -153,10 +153,10 @@ run.cmd "D:\Yandex\...\Sync Data\LevelDB" "D:\ViBoo-экспорт"
 
 ## Проверка целостности (необязательно)
 
-В разделе Releases рядом с архивом опубликован файл `ViBoo-Yandex-Tablo-Export-1.1.sha256`. Сравнить хеш скачанного архива можно в PowerShell:
+В разделе Releases рядом с архивом опубликован файл `ViBoo-Yandex-Tablo-Export-1.2.sha256`. Сравнить хеш скачанного архива можно в PowerShell:
 
 ```powershell
-Get-FileHash .\ViBoo-Yandex-Tablo-Export-1.1.zip -Algorithm SHA256
+Get-FileHash .\ViBoo-Yandex-Tablo-Export-1.2.zip -Algorithm SHA256
 ```
 
 Строка `Hash` должна совпасть с хешем в `.sha256`-файле. Если хеши разные, архив повреждён или был изменён — не запускайте его.
